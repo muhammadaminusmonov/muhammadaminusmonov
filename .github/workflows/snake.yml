@@ -24,7 +24,9 @@ jobs:
         with:
           path: repo
       - name: activity graph
-        run: python3 repo/.github/scripts/activity_graph.py ${{ github.repository_owner }} dist/activity-graph.svg
+        run: |
+          python3 repo/.github/scripts/activity_graph.py ${{ github.repository_owner }} /tmp/activity-graph.svg
+          sudo cp /tmp/activity-graph.svg dist/activity-graph.svg
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - uses: crazy-max/ghaction-github-pages@v4
