@@ -94,7 +94,7 @@ habits:    tests before merge · one change, one release · measure before claim
   <img src="https://streak-stats.demolab.com?user=muhammadaminusmonov&theme=tokyonight&hide_border=true&background=0d1117&ring=00e5a0&fire=fbbf24&currStreakLabel=00e5a0" />
 </p>
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=muhammadaminusmonov&bg_color=0d1117&color=38bdf8&line=00e5a0&point=a78bfa&area=true&area_color=00e5a0&hide_border=true" />
+  <img width="100%" alt="contribution activity, last 31 days" src="https://raw.githubusercontent.com/muhammadaminusmonov/muhammadaminusmonov/output/activity-graph.svg" />
 </p>
 
 <p align="center">
